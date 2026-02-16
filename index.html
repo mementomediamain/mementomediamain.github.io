@@ -72,7 +72,7 @@
 <body>
   <main class="wrap">
     <h1>iOS Deploy Helper</h1>
-    <p class="muted">Generate App Store Connect-ready metadata and verify required links (Support, Privacy, Marketing).</p>
+    <p class="muted">Generate App Store Connect-ready metadata and verify required links (Support, Privacy).</p>
 
     <section class="card">
       <h2>1) App Metadata Generator</h2>
@@ -106,7 +106,7 @@
       <h2>2) App Store Connect Preflight Checklist</h2>
       <div class="checkbox"><input type="checkbox" /> <span>Support URL is public and includes contact email + troubleshooting.</span></div>
       <div class="checkbox"><input type="checkbox" /> <span>Privacy Policy URL is public and explains data collection/permissions.</span></div>
-      <div class="checkbox"><input type="checkbox" /> <span>Marketing URL is set (recommended, optional).</span></div>
+      <div class="checkbox"><input type="checkbox" /> <span>No extra public pages are exposed beyond Support and Privacy.</span></div>
       <div class="checkbox"><input type="checkbox" /> <span>Keywords, subtitle, description, and promotional text are complete.</span></div>
       <div class="checkbox"><input type="checkbox" /> <span>Screenshots uploaded for required iPhone sizes.</span></div>
       <div class="checkbox"><input type="checkbox" /> <span>App Review notes prepared (test credentials if login required).</span></div>
@@ -119,7 +119,6 @@
       <ul>
         <li><a href="support.html">support.html</a> – paste this as <strong>Support URL</strong>.</li>
         <li><a href="privacy.html">privacy.html</a> – paste this as <strong>Privacy Policy URL</strong>.</li>
-        <li><a href="marketing.html">marketing.html</a> – use as <strong>Marketing URL</strong> (optional).</li>
       </ul>
     </section>
 
@@ -141,8 +140,6 @@
 
       const supportUrl = `${baseUrl}/support.html`;
       const privacyUrl = `${baseUrl}/privacy.html`;
-      const marketingUrl = `${baseUrl}/marketing.html`;
-
       const result = [
         `App Name: ${appName}`,
         `Bundle ID: ${bundleId}`,
@@ -151,7 +148,6 @@
         'Paste these into App Store Connect:',
         `Support URL: ${supportUrl}`,
         `Privacy Policy URL: ${privacyUrl}`,
-        `Marketing URL: ${marketingUrl}`,
         '',
         'Suggested promotional description:',
         `${description}`,
